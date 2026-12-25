@@ -44,4 +44,4 @@ making technical topics understandable for everyday people)
 <p align="center">
   <img src="https://github.com/taraisredacted/Networking-Fundamentals-Guides/blob/main/GIFs/computeronvirus.gif?raw=true" />
 </p>
- whoxy-verify=8d4c97a0fc039e3e5133de0b
+ <!-- whoxy-verify=8d4c97a0fc039e3e5133de0b -->
